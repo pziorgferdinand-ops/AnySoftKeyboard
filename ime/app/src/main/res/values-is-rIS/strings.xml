@@ -743,4 +743,5 @@
     <string name="touch_trajectory_correction_title">Leiðrétting snertiferils</string>
     <string name="touch_trajectory_correction_summary_on">Bættu nákvæmni lykla með því að sameina hnit snertingar og lyftingar við hraðan innslátt</string>
     <string name="touch_trajectory_correction_summary_off">Reiða sig einvörðungu á hnit lyftingar</string>
+    <!-- Holiday and Event Public Notices -->
 </resources>

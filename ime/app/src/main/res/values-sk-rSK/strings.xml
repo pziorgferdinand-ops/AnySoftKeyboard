@@ -98,4 +98,5 @@
     <string name="prefs_providers_operation_success">Hotovo</string>
     <string name="prefs_providers_operation_failed">Chyba!</string>
     <string name="gesture_typing_alert_title">BETA funkcia!</string>
+    <!-- Holiday and Event Public Notices -->
 </resources>

@@ -723,4 +723,5 @@
     <string name="wizard_allow_notification_permission">Értesítések fogadása az AnySoftKeyboard-tól</string>
     <string name="setup_wizard_step_notification_permissions_details">Ritka esetekben (például alkalmazásösszeomlás esetén) eszközértesítést kell megjelenítenünk. Ez ajánlott, de az értesítések letiltása nem befolyásolja az alkalmazás működését.</string>
     <string name="wizard_skip_notification_permission">Ne küldjön éresítéseket</string>
+    <!-- Holiday and Event Public Notices -->
 </resources>

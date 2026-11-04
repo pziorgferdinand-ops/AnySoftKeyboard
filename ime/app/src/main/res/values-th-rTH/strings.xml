@@ -293,4 +293,5 @@
     <string name="pick_prefs_providers_to_restore">ต้องการกู้ข้อมูลอะไร</string>
     <string name="prefs_providers_operation_success">สำเร็จ</string>
     <string name="prefs_providers_operation_failed">ล้มเหลว!</string>
+    <!-- Holiday and Event Public Notices -->
 </resources>

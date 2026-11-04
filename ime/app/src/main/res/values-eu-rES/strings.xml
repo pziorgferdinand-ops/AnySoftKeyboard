@@ -648,4 +648,5 @@
     <string name="wizard_allow_notification_permission">Onartu AnySoftKeyboard-ek bidalitako jakinarazpenak</string>
     <string name="setup_wizard_step_notification_permissions_details">Kasu arraro batzuetan (adibidez aplikazioak huts egiten duenean), gailura jakinarazpena bidaltzeko beharra edukiko genuke. Hau aktibatzea gomendatzen da, baina ez baduzu aktibatzen aplikazioak berdin funtzionatuko du.</string>
     <string name="wizard_skip_notification_permission">Ez onartu jakinarazpenik</string>
+    <!-- Holiday and Event Public Notices -->
 </resources>

@@ -704,4 +704,5 @@ no ecrã (pode ser necessário reiniciar)    </string>
     <string name="wizard_allow_notification_permission">Permitir notificações do AnySoftKeyboard</string>
     <string name="setup_wizard_step_notification_permissions_details">Em casos raros (por exemplo, falhas na aplicação) precisaremos publicar uma notificação do dispositivo. Isto é recomendado mas a desativação da notificação não afetará o comportamento desta aplicação.</string>
     <string name="wizard_skip_notification_permission">Não permitir notificações</string>
+    <!-- Holiday and Event Public Notices -->
 </resources>

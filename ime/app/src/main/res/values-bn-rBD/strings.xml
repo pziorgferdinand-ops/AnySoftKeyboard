@@ -113,4 +113,5 @@
     <string name="prefs_providers_operation_success">সফল</string>
     <string name="prefs_providers_operation_failed">ব্যর্থ!</string>
     <string name="gesture_typing_alert_button">বুঝেছি</string>
+    <!-- Holiday and Event Public Notices -->
 </resources>

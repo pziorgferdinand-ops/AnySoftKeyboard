@@ -642,4 +642,5 @@
     <string name="touch_trajectory_correction_title">Korrektur der Touch-Spurführung</string>
     <string name="touch_trajectory_correction_summary_on">Die Genauigkeit beim Tippen verbessern, indem beim schnellen Tippen die Koordinaten beim Anschlagen und Abheben der Finger kombiniert werden</string>
     <string name="touch_trajectory_correction_summary_off">Nur auf die Koordinaten beim Abheben der Finger beziehen</string>
+    <!-- Holiday and Event Public Notices -->
 </resources>

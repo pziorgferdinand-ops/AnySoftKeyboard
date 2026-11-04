@@ -635,4 +635,5 @@
     <string name="wizard_allow_notification_permission">Разрешить уведомления от AnySoftKeyboard</string>
     <string name="setup_wizard_step_notification_permissions_details">В редких случаях (например, сбои приложения) нам необходимо опубликовать уведомление об устройстве. Это рекомендуется, но запрет на уведомление не повлияет на поведение этого приложения.</string>
     <string name="wizard_skip_notification_permission">Запретить уведомления</string>
+    <!-- Holiday and Event Public Notices -->
 </resources>

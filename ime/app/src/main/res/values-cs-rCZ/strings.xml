@@ -531,4 +531,5 @@
     <string name="aosp_light_theme_name">Světlý motiv AOSP</string>
     <string name="aosp_light_theme_description">Světlá ve stylu AOSP</string>
     <string name="delete_all_clipboard_entries">Prázdná schránka</string>
+    <!-- Holiday and Event Public Notices -->
 </resources>

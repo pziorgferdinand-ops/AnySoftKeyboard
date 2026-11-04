@@ -771,4 +771,5 @@
     <string name="touch_trajectory_correction_title">შეხების მიმართულების შესწორება</string>
     <string name="touch_trajectory_correction_summary_on">აუმჯობესებს სიზუსტეს შეხებით დაწოლა-აშვების ურთიერთშეფარდებით სწრაფი აკრეფისას</string>
     <string name="touch_trajectory_correction_summary_off">ეფუძნება უშუალოდ დაწოლა-აშვების ფარდობას</string>
+    <!-- Holiday and Event Public Notices -->
 </resources>

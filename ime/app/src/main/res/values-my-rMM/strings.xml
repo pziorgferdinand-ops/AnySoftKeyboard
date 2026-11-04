@@ -188,4 +188,5 @@
     <string name="setup_wizard_step_three_action_languages">lang_key_shows_popup</string>
     <string name="setup_wizard_step_download_title">lang_key_shows_popup</string>
     <string name="setup_wizard_step_download_action">lang_key_shows_popup</string>
+    <!-- Holiday and Event Public Notices -->
 </resources>

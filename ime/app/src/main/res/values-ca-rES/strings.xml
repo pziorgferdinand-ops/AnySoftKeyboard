@@ -679,4 +679,5 @@
     <string name="wizard_allow_notification_permission">Permet notificacions de l\'AnySoftKeyboard</string>
     <string name="setup_wizard_step_notification_permissions_details">En situacions poc habituals (p. ex. si l\'aplicació falla) necessitarem enviar una notificació. És una opció recomanable, però inhabilitar el servei de notificacions no afectarà el comportament de l\'aplicació.</string>
     <string name="wizard_skip_notification_permission">No permitis notificacions</string>
+    <!-- Holiday and Event Public Notices -->
 </resources>
